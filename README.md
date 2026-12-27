@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # SmartBrief AI – Intelligent Text Summarizer
 
 SmartBrief AI is a purpose-built text summarization web application created for university assignment AI-4. It accepts articles, study notes, paragraphs, and documents, then uses Groq's fast LLM inference to produce an accurate summary in the selected length and format.
@@ -210,7 +209,3 @@ Vercel will install dependencies, run the build, and host both the frontend and 
 - [x] Accessible labels, keyboard focus, and status updates
 - [x] Beginner-friendly README and `.env.example`
 - [x] Vercel-ready build structure
-=======
-# AI_webapp
-An AI-powered text summarization web application built with Next.js, React, TypeScript, Tailwind CSS, and Groq API. It provides real-time streaming summaries, customizable summary lengths, and a responsive user interface.
->>>>>>> 158babf9f81752eeeef18d20850dc7b6c5febf0a
